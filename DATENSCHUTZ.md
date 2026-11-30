@@ -6,10 +6,11 @@
 
 Tab-List Sync überträgt Daten ausschließlich an den Server, den du selbst einträgst (deine Nextcloud oder einen anderen WebDAV-Server). furioSys erhält keine Daten, betreibt keinen Server für die Erweiterung und setzt keine Analyse-, Werbe- oder Tracking-Dienste ein.
 
-## Verantwortlich
+## Entwickler und Verantwortung
 
-Für die Erweiterung: furioSys, [Name, Anschrift, E-Mail-Adresse].
-Für die Daten auf deinem Server bist du selbst bzw. der Betreiber deines Servers verantwortlich.
+Entwickler der Erweiterung: furioSys, [Name], Kontakt: [E-Mail-Adresse].
+
+Die Erweiterung überträgt keine Daten an den Entwickler. Sie verbindet sich ausschließlich mit dem Server, den du selbst einträgst. Für diesen Server und die dort gespeicherten Daten bist du selbst verantwortlich bzw. der Betreiber, den du dafür gewählt hast (z. B. dein Nextcloud-Anbieter). Das betrifft auch Zugriffsrechte, Sicherungen und die Löschung.
 
 ## Welche Daten die Erweiterung verarbeitet
 
@@ -56,7 +57,7 @@ Da furioSys keine personenbezogenen Daten aus der Erweiterung erhält, gibt es b
 
 **In short:** Tab-List Sync sends data only to the server you enter yourself (your Nextcloud or another WebDAV server). furioSys receives no data, runs no server for the extension and uses no analytics, advertising or tracking services.
 
-**Responsible for the extension:** furioSys, [name, address, email]. You or your server's operator are responsible for the data on your server.
+**Developer and responsibility:** furioSys, [name], contact: [email address]. The extension transfers no data to the developer. It connects only to the server you enter yourself. You, or the operator you chose (e.g. your Nextcloud provider), are responsible for that server and the data stored there, including access rights, backups and deletion.
 
 **Data processed:** addresses and titles of open tabs (private windows excluded), bookmarks, browsing history of the chosen days (off by default), favicons from the browser cache, device name, browser, operating system, device ID and time of the last change. These go to your server only. Server address, user name, password or app password, passphrase, derived keys, settings and the cache of other devices' lists stay local in the browser profile (the passphrase optionally only until the browser closes). You choose in the settings what is transferred.
 

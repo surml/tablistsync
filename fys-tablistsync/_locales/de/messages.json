@@ -1,0 +1,437 @@
+{
+	"extName": {
+		"message": "Tab-List Sync (WebDAV)"
+	},
+	"extShortName": {
+		"message": "Tab-List Sync"
+	},
+	"extDescription": {
+		"message": "Zeigt die offenen Tabs, Lesezeichen und den Verlauf deiner anderen Geräte als Liste – über deine eigene Nextcloud oder einen WebDAV-Server, optional verschlüsselt."
+	},
+	"popupSettings": {
+		"message": "Einstellungen"
+	},
+	"popupPinned": {
+		"message": "Angeheftet"
+	},
+	"popupLocked": {
+		"message": "Die Liste dieses Geräts ist verschlüsselt. Trag in den Einstellungen die gemeinsame Passphrase ein, um sie zu sehen."
+	},
+	"popupDecryptFailed": {
+		"message": "Die Liste dieses Geräts lässt sich mit deiner Passphrase nicht entschlüsseln. Ist auf beiden Geräten dieselbe eingetragen?"
+	},
+	"popupNoTabs": {
+		"message": "Auf diesem Gerät sind keine Tabs offen."
+	},
+	"popupUpdated": {
+		"message": "Stand: $1"
+	},
+	"popupInactive": {
+		"message": "seit $1 Tagen inaktiv"
+	},
+	"popupRemoveConfirm": {
+		"message": "„$1“ aus der Liste und vom Server entfernen? Meldet sich das Gerät wieder, erscheint es erneut."
+	},
+	"popupRemove": {
+		"message": "Entfernen"
+	},
+	"popupNotConnected": {
+		"message": "Noch nicht mit deiner Nextcloud verbunden."
+	},
+	"popupSetup": {
+		"message": "Einrichten"
+	},
+	"popupOffline": {
+		"message": "Aktualisieren fehlgeschlagen ($1) – angezeigt wird der zuletzt geladene Stand."
+	},
+	"popupNoDevices": {
+		"message": "Noch keine anderen Geräte. Installiere die Erweiterung auf einem zweiten Gerät und verbinde es mit derselben Nextcloud."
+	},
+	"popupLoading": {
+		"message": "Lade die Listen der anderen Geräte …"
+	},
+	"optTitle": {
+		"message": "Tab-List Sync (WebDAV) – Einstellungen"
+	},
+	"optConnection": {
+		"message": "Verbindung"
+	},
+	"optRemoveOwnOnLogout": {
+		"message": "Beim Abmelden die Dateien (Tabs, Lesezeichen, Verlauf) dieses Geräts vom Server löschen"
+	},
+	"optTest": {
+		"message": "Verbindung testen"
+	},
+	"optLogout": {
+		"message": "Abmelden"
+	},
+	"optNcUrl": {
+		"message": "Adresse deiner Nextcloud"
+	},
+	"optNcUrlPh": {
+		"message": "cloud.example.com"
+	},
+	"optNcUrlHelp": {
+		"message": "Es öffnet sich deine Nextcloud. Melde dich an und klicke auf „Zugriff gewähren“ – das App-Passwort wird automatisch angelegt."
+	},
+	"optNcConnect": {
+		"message": "Mit Nextcloud verbinden"
+	},
+	"optNcWaiting": {
+		"message": "Warte auf die Freigabe in deiner Nextcloud … Bitte im geöffneten Tab anmelden und „Zugriff gewähren“ klicken."
+	},
+	"optNcReopen": {
+		"message": "Anmeldeseite erneut öffnen"
+	},
+	"optNcCancel": {
+		"message": "Abbrechen"
+	},
+	"optNcChecking": {
+		"message": "Prüfe die Nextcloud …"
+	},
+	"optGrant": {
+		"message": "Zugriff erlauben"
+	},
+	"optGrantText": {
+		"message": "Deine Nextcloud meldet sich unter $1. Bitte erlaube der Erweiterung den Zugriff auf diese Adresse."
+	},
+	"optOtherServer": {
+		"message": "Anderer WebDAV-Server (ohne Nextcloud-Anmeldung)"
+	},
+	"optDavUrl": {
+		"message": "WebDAV-Adresse"
+	},
+	"optDavUser": {
+		"message": "Benutzer"
+	},
+	"optDavPassword": {
+		"message": "Passwort"
+	},
+	"optDavConnect": {
+		"message": "Verbinden"
+	},
+	"optConnectedNc": {
+		"message": "Verbunden mit der Nextcloud $1 als $2."
+	},
+	"optConnectedDav": {
+		"message": "Verbunden mit dem WebDAV-Server $1 als $2."
+	},
+	"optConnectedMsg": {
+		"message": "Verbunden. Die erste Synchronisation läuft."
+	},
+	"optLoggedOut": {
+		"message": "Abgemeldet."
+	},
+	"optDevice": {
+		"message": "Dieses Gerät"
+	},
+	"optDeviceName": {
+		"message": "Gerätename"
+	},
+	"optDeviceNameHelp": {
+		"message": "So erscheint dieses Gerät als Reiter auf den anderen Geräten, z. B. der Rechnername."
+	},
+	"optInterval": {
+		"message": "Abgleich alle … Minuten"
+	},
+	"optFolder": {
+		"message": "Ordner auf dem Server"
+	},
+	"optFolderHelp": {
+		"message": "Auf allen Geräten gleich lassen. Darin liegt pro Gerät eine JSON-Datei."
+	},
+	"optAppearance": {
+		"message": "Darstellung"
+	},
+	"optAppearanceLabel": {
+		"message": "Farben der Liste"
+	},
+	"optAppearanceAuto": {
+		"message": "Wie Browser bzw. System"
+	},
+	"optAppearanceLight": {
+		"message": "Hell"
+	},
+	"optAppearanceDark": {
+		"message": "Dunkel"
+	},
+	"optAppearanceHelp": {
+		"message": "„Wie Browser bzw. System“ übernimmt hell/dunkel und die Akzentfarbe des Systems. Die individuellen Farben eines Vivaldi-Themes gibt Vivaldi nicht an Erweiterungen weiter."
+	},
+	"optEncryption": {
+		"message": "Verschlüsselung"
+	},
+	"optEncrypt": {
+		"message": "Tabs, Lesezeichen und Verlauf dieses Geräts verschlüsselt hochladen"
+	},
+	"optPassphrase": {
+		"message": "Gemeinsame Passphrase (mind. 10 Zeichen)"
+	},
+	"optPassphraseHelp": {
+		"message": "Auf allen Geräten gleich. Wird auch gebraucht, um verschlüsselte Listen anderer Geräte zu lesen. Sie wird lokal im Browserprofil gespeichert."
+	},
+	"optSave": {
+		"message": "Speichern"
+	},
+	"optSaved": {
+		"message": "Gespeichert."
+	},
+	"optMaintenance": {
+		"message": "Status & Wartung"
+	},
+	"optLastUpload": {
+		"message": "Hochgeladen: $1"
+	},
+	"optLastCheck": {
+		"message": "Andere Geräte geprüft: $1"
+	},
+	"optDeviceId": {
+		"message": "Geräte-ID:"
+	},
+	"optSyncNow": {
+		"message": "Jetzt abgleichen"
+	},
+	"optSyncing": {
+		"message": "Gleiche ab …"
+	},
+	"optSynced": {
+		"message": "Abgeglichen."
+	},
+	"optNewId": {
+		"message": "Neue Geräte-ID"
+	},
+	"optNewIdHelp": {
+		"message": "Nur nötig, wenn du ein Browserprofil auf einen anderen Rechner kopiert hast – sonst überschreiben sich beide gegenseitig."
+	},
+	"optNewIdConfirm": {
+		"message": "Neue Geräte-ID erzeugen? Die alte Datei dieses Geräts wird vom Server gelöscht."
+	},
+	"optNewIdDone": {
+		"message": "Neue Geräte-ID erzeugt."
+	},
+	"optTesting": {
+		"message": "Teste die Verbindung …"
+	},
+	"optTestOk": {
+		"message": "Verbindung funktioniert."
+	},
+	"err_not_connected": {
+		"message": "Nicht verbunden."
+	},
+	"err_server_permission": {
+		"message": "Die Erweiterung hat keinen Zugriff auf den Server – bitte erlauben."
+	},
+	"err_auth_failed": {
+		"message": "Anmeldung abgelehnt – bitte neu verbinden."
+	},
+	"err_not_found": {
+		"message": "Nicht gefunden – stimmt die Adresse?"
+	},
+	"err_http_error": {
+		"message": "Fehler des Servers."
+	},
+	"err_network_error": {
+		"message": "Server nicht erreichbar"
+	},
+	"err_decrypt_failed": {
+		"message": "Entschlüsselung fehlgeschlagen – falsche Passphrase?"
+	},
+	"err_invalid_file": {
+		"message": "Die Datei dieses Geräts ist unlesbar oder hat ein unbekanntes Format."
+	},
+	"err_no_passphrase": {
+		"message": "Verschlüsselung ist eingeschaltet, aber keine Passphrase eingetragen."
+	},
+	"err_not_nextcloud": {
+		"message": "Unter dieser Adresse wurde keine Nextcloud gefunden."
+	},
+	"err_maintenance": {
+		"message": "Die Nextcloud ist gerade im Wartungsmodus."
+	},
+	"err_login_failed": {
+		"message": "Die Nextcloud hat die Anmeldung nicht gestartet."
+	},
+	"err_login_timeout": {
+		"message": "Die Freigabe wurde nicht rechtzeitig erteilt. Bitte erneut verbinden."
+	},
+	"err_aborted": {
+		"message": "Abgebrochen."
+	},
+	"err_bad_url": {
+		"message": "Bitte eine gültige Adresse eingeben."
+	},
+	"err_passphrase_short": {
+		"message": "Die Passphrase muss mindestens 10 Zeichen haben."
+	},
+	"err_unknown": {
+		"message": "Unbekannter Fehler."
+	},
+	"popupViewTabs": {
+		"message": "Tabs"
+	},
+	"popupViewBookmarks": {
+		"message": "Lesezeichen"
+	},
+	"popupNoBookmarks": {
+		"message": "Dieses Gerät hat keine Lesezeichen."
+	},
+	"popupNoBookmarksTransferred": {
+		"message": "Dieses Gerät überträgt keine Lesezeichen (ausgeschaltet oder ältere Version der Erweiterung)."
+	},
+	"popupNoTabsTransferred": {
+		"message": "Dieses Gerät überträgt keine Tabs."
+	},
+	"optTransfer": {
+		"message": "Übertragen"
+	},
+	"optSyncTabs": {
+		"message": "Tabs übertragen"
+	},
+	"optSyncBookmarks": {
+		"message": "Lesezeichen übertragen"
+	},
+	"optTransferOff": {
+		"message": "Ist alles aus, werden die Dateien dieses Geräts vom Server gelöscht und nichts mehr hochgeladen. Die Listen der anderen Geräte siehst du weiterhin."
+	},
+	"popupSyncNow": {
+		"message": "Jetzt synchronisieren"
+	},
+	"popupViewHistory": {
+		"message": "Verlauf"
+	},
+	"popupToday": {
+		"message": "Heute"
+	},
+	"popupYesterday": {
+		"message": "Gestern"
+	},
+	"popupNoHistory": {
+		"message": "Im eingestellten Zeitraum gibt es auf diesem Gerät keinen Verlauf."
+	},
+	"popupNoHistoryTransferred": {
+		"message": "Dieses Gerät überträgt keinen Verlauf (ausgeschaltet oder ältere Version der Erweiterung)."
+	},
+	"optSyncHistory": {
+		"message": "Verlauf übertragen"
+	},
+	"optHistoryDays": {
+		"message": "Verlauf der letzten … Tage"
+	},
+	"optHistoryMax": {
+		"message": "Höchstens … Links"
+	},
+	"optHistoryHelp": {
+		"message": "Jede Seite erscheint einmal, mit dem letzten Besuch. Es gilt die Grenze, die zuerst erreicht ist (1–90 Tage, 1–5 000 Links). Der Verlauf liegt in einer eigenen Datei und wird im Abgleich-Intervall übertragen; Tabs und Lesezeichen warten nie auf ihn."
+	},
+	"popupSearch": {
+		"message": "Suchen"
+	},
+	"popupSearchPh": {
+		"message": "Tabs, Lesezeichen und Verlauf durchsuchen …"
+	},
+	"popupNoHits": {
+		"message": "Keine Treffer."
+	},
+	"popupWindowN": {
+		"message": "Fenster $1"
+	},
+	"popupHistoryFolder": {
+		"message": "Verlauf $1"
+	},
+	"menuOpenTab": {
+		"message": "Als Tab öffnen"
+	},
+	"menuOpenTabs": {
+		"message": "Alle als Tabs öffnen ($1)"
+	},
+	"menuOpenBackground": {
+		"message": "Als Hintergrund-Tab öffnen"
+	},
+	"menuOpenBackgroundAll": {
+		"message": "Alle als Hintergrund-Tabs öffnen ($1)"
+	},
+	"menuOpenWindow": {
+		"message": "In neuem Fenster öffnen"
+	},
+	"menuOpenWindowAll": {
+		"message": "Alle in neuem Fenster öffnen ($1)"
+	},
+	"menuOpenPrivate": {
+		"message": "In privatem Fenster öffnen"
+	},
+	"menuOpenPrivateAll": {
+		"message": "Alle in privatem Fenster öffnen ($1)"
+	},
+	"menuCopyLink": {
+		"message": "Link kopieren"
+	},
+	"menuCopyLinks": {
+		"message": "Links kopieren ($1)"
+	},
+	"menuCopyText": {
+		"message": "Titel und Link kopieren (Text)"
+	},
+	"menuCopyTextAll": {
+		"message": "Titel und Links kopieren (Text)"
+	},
+	"menuCopyMd": {
+		"message": "Titel und Link kopieren (Markdown)"
+	},
+	"menuCopyMdAll": {
+		"message": "Titel und Links kopieren (Markdown)"
+	},
+	"menuImport": {
+		"message": "In die Lesezeichen importieren …"
+	},
+	"dlgCancel": {
+		"message": "Abbrechen"
+	},
+	"dlgOpen": {
+		"message": "Öffnen"
+	},
+	"dlgOpenConfirm": {
+		"message": "$1 Tabs öffnen?"
+	},
+	"dlgImportTitle": {
+		"message": "In welchen Ordner deiner Lesezeichen?"
+	},
+	"dlgImport": {
+		"message": "Importieren"
+	},
+	"importDone": {
+		"message": "$1 importiert, $2 übersprungen, $3 umbenannt."
+	},
+	"copied": {
+		"message": "In die Zwischenablage kopiert."
+	},
+	"err_incognito_failed": {
+		"message": "Das private Fenster ließ sich nicht öffnen."
+	},
+	"err_open_failed": {
+		"message": "Das Fenster ließ sich nicht öffnen."
+	},
+	"popupUnencrypted": {
+		"message": "Dieses Gerät lädt seine Liste unverschlüsselt hoch. Weil bei dir die Verschlüsselung eingeschaltet ist, wird sie nicht angezeigt: Sie könnte von jemandem stammen, der die Passphrase nicht kennt."
+	},
+	"optForgetPassphrase": {
+		"message": "Beim Abmelden auch die Passphrase vergessen"
+	},
+	"optRememberPassphrase": {
+		"message": "Passphrase dauerhaft merken (aus: nur bis zum Schließen des Browsers, danach neu eingeben)"
+	},
+	"optHistoryNotice": {
+		"message": "Der Verlauf der eingestellten Tage wird an deinen Server übertragen und ist dort für alle lesbar, die Zugriff auf den Ordner haben. Mit eingeschalteter Verschlüsselung liegt er nur verschlüsselt auf dem Server."
+	},
+	"optPlainWarning": {
+		"message": "Die Verschlüsselung ist aus: Tabs, Lesezeichen und Verlauf liegen im Klartext auf dem Server. Gerätename, Browser und System sind auch mit Verschlüsselung lesbar."
+	},
+	"err_insecure_url": {
+		"message": "Aus Sicherheitsgründen sind nur Server mit https:// erlaubt (http:// nur für localhost)."
+	},
+	"err_login_mismatch": {
+		"message": "Die Nextcloud hat für die Anmeldung auf eine andere Adresse verwiesen. Aus Sicherheitsgründen wurde abgebrochen."
+	},
+	"err_too_large": {
+		"message": "Eine Datei auf dem Server ist zu groß und wurde übersprungen."
+	}
+}

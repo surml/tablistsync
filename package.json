@@ -1,0 +1,9 @@
+{
+  "name": "fys-tablistsync",
+  "private": true,
+  "type": "module",
+  "description": "Development helper only (tests). Not part of the packaged extension.",
+  "scripts": {
+    "test": "node tests/unit.mjs"
+  }
+}

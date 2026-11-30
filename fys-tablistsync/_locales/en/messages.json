@@ -1,0 +1,437 @@
+{
+	"extName": {
+		"message": "Tab-List Sync (WebDAV)"
+	},
+	"extShortName": {
+		"message": "Tab-List Sync"
+	},
+	"extDescription": {
+		"message": "Shows the open tabs, bookmarks and history of your other devices as a list – via your own Nextcloud or WebDAV server, optionally encrypted."
+	},
+	"popupSettings": {
+		"message": "Settings"
+	},
+	"popupPinned": {
+		"message": "Pinned"
+	},
+	"popupLocked": {
+		"message": "This device's list is encrypted. Enter the shared passphrase in the settings to see it."
+	},
+	"popupDecryptFailed": {
+		"message": "This device's list cannot be decrypted with your passphrase. Is the same one set on both devices?"
+	},
+	"popupNoTabs": {
+		"message": "No tabs are open on this device."
+	},
+	"popupUpdated": {
+		"message": "As of $1"
+	},
+	"popupInactive": {
+		"message": "inactive for $1 days"
+	},
+	"popupRemoveConfirm": {
+		"message": "Remove “$1” from the list and the server? If the device syncs again, it reappears."
+	},
+	"popupRemove": {
+		"message": "Remove"
+	},
+	"popupNotConnected": {
+		"message": "Not connected to your Nextcloud yet."
+	},
+	"popupSetup": {
+		"message": "Set up"
+	},
+	"popupOffline": {
+		"message": "Refresh failed ($1) – showing the last loaded state."
+	},
+	"popupNoDevices": {
+		"message": "No other devices yet. Install the extension on a second device and connect it to the same Nextcloud."
+	},
+	"popupLoading": {
+		"message": "Loading the other devices' lists …"
+	},
+	"optTitle": {
+		"message": "Tab-List Sync (WebDAV) – Settings"
+	},
+	"optConnection": {
+		"message": "Connection"
+	},
+	"optRemoveOwnOnLogout": {
+		"message": "Delete this device's files (tabs, bookmarks, history) from the server when logging out"
+	},
+	"optTest": {
+		"message": "Test connection"
+	},
+	"optLogout": {
+		"message": "Log out"
+	},
+	"optNcUrl": {
+		"message": "Address of your Nextcloud"
+	},
+	"optNcUrlPh": {
+		"message": "cloud.example.com"
+	},
+	"optNcUrlHelp": {
+		"message": "Your Nextcloud opens. Log in and click “Grant access” – the app password is created automatically."
+	},
+	"optNcConnect": {
+		"message": "Connect to Nextcloud"
+	},
+	"optNcWaiting": {
+		"message": "Waiting for approval in your Nextcloud … Please log in in the opened tab and click “Grant access”."
+	},
+	"optNcReopen": {
+		"message": "Reopen login page"
+	},
+	"optNcCancel": {
+		"message": "Cancel"
+	},
+	"optNcChecking": {
+		"message": "Checking the Nextcloud …"
+	},
+	"optGrant": {
+		"message": "Allow access"
+	},
+	"optGrantText": {
+		"message": "Your Nextcloud reports the address $1. Please allow the extension to access it."
+	},
+	"optOtherServer": {
+		"message": "Other WebDAV server (without Nextcloud login)"
+	},
+	"optDavUrl": {
+		"message": "WebDAV address"
+	},
+	"optDavUser": {
+		"message": "User"
+	},
+	"optDavPassword": {
+		"message": "Password"
+	},
+	"optDavConnect": {
+		"message": "Connect"
+	},
+	"optConnectedNc": {
+		"message": "Connected to the Nextcloud $1 as $2."
+	},
+	"optConnectedDav": {
+		"message": "Connected to the WebDAV server $1 as $2."
+	},
+	"optConnectedMsg": {
+		"message": "Connected. The first sync is running."
+	},
+	"optLoggedOut": {
+		"message": "Logged out."
+	},
+	"optDevice": {
+		"message": "This device"
+	},
+	"optDeviceName": {
+		"message": "Device name"
+	},
+	"optDeviceNameHelp": {
+		"message": "This is how this device appears as a tab on the other devices, e.g. the computer name."
+	},
+	"optInterval": {
+		"message": "Sync every … minutes"
+	},
+	"optFolder": {
+		"message": "Folder on the server"
+	},
+	"optFolderHelp": {
+		"message": "Keep identical on all devices. It holds one JSON file per device."
+	},
+	"optAppearance": {
+		"message": "Appearance"
+	},
+	"optAppearanceLabel": {
+		"message": "Colours of the list"
+	},
+	"optAppearanceAuto": {
+		"message": "Like browser or system"
+	},
+	"optAppearanceLight": {
+		"message": "Light"
+	},
+	"optAppearanceDark": {
+		"message": "Dark"
+	},
+	"optAppearanceHelp": {
+		"message": "“Like browser or system” follows light/dark and the system accent colour. Vivaldi does not pass the individual colours of a Vivaldi theme to extensions."
+	},
+	"optEncryption": {
+		"message": "Encryption"
+	},
+	"optEncrypt": {
+		"message": "Upload this device's tabs, bookmarks and history encrypted"
+	},
+	"optPassphrase": {
+		"message": "Shared passphrase (at least 10 characters)"
+	},
+	"optPassphraseHelp": {
+		"message": "Same on all devices. Also needed to read other devices' encrypted lists. It is stored locally in the browser profile."
+	},
+	"optSave": {
+		"message": "Save"
+	},
+	"optSaved": {
+		"message": "Saved."
+	},
+	"optMaintenance": {
+		"message": "Status & maintenance"
+	},
+	"optLastUpload": {
+		"message": "Uploaded: $1"
+	},
+	"optLastCheck": {
+		"message": "Other devices checked: $1"
+	},
+	"optDeviceId": {
+		"message": "Device ID:"
+	},
+	"optSyncNow": {
+		"message": "Sync now"
+	},
+	"optSyncing": {
+		"message": "Syncing …"
+	},
+	"optSynced": {
+		"message": "Synced."
+	},
+	"optNewId": {
+		"message": "New device ID"
+	},
+	"optNewIdHelp": {
+		"message": "Only needed if you copied a browser profile to another computer – otherwise both overwrite each other."
+	},
+	"optNewIdConfirm": {
+		"message": "Generate a new device ID? This device's old file is deleted from the server."
+	},
+	"optNewIdDone": {
+		"message": "New device ID generated."
+	},
+	"optTesting": {
+		"message": "Testing the connection …"
+	},
+	"optTestOk": {
+		"message": "Connection works."
+	},
+	"err_not_connected": {
+		"message": "Not connected."
+	},
+	"err_server_permission": {
+		"message": "The extension has no access to the server – please allow it."
+	},
+	"err_auth_failed": {
+		"message": "Login rejected – please reconnect."
+	},
+	"err_not_found": {
+		"message": "Not found – is the address correct?"
+	},
+	"err_http_error": {
+		"message": "Server error."
+	},
+	"err_network_error": {
+		"message": "Server not reachable"
+	},
+	"err_decrypt_failed": {
+		"message": "Decryption failed – wrong passphrase?"
+	},
+	"err_invalid_file": {
+		"message": "This device's file is unreadable or has an unknown format."
+	},
+	"err_no_passphrase": {
+		"message": "Encryption is on, but no passphrase is set."
+	},
+	"err_not_nextcloud": {
+		"message": "No Nextcloud found at this address."
+	},
+	"err_maintenance": {
+		"message": "The Nextcloud is in maintenance mode."
+	},
+	"err_login_failed": {
+		"message": "The Nextcloud did not start the login."
+	},
+	"err_login_timeout": {
+		"message": "Access was not granted in time. Please connect again."
+	},
+	"err_aborted": {
+		"message": "Cancelled."
+	},
+	"err_bad_url": {
+		"message": "Please enter a valid address."
+	},
+	"err_passphrase_short": {
+		"message": "The passphrase needs at least 10 characters."
+	},
+	"err_unknown": {
+		"message": "Unknown error."
+	},
+	"popupViewTabs": {
+		"message": "Tabs"
+	},
+	"popupViewBookmarks": {
+		"message": "Bookmarks"
+	},
+	"popupNoBookmarks": {
+		"message": "This device has no bookmarks."
+	},
+	"popupNoBookmarksTransferred": {
+		"message": "This device does not share its bookmarks (switched off or older version of the extension)."
+	},
+	"popupNoTabsTransferred": {
+		"message": "This device does not share its tabs."
+	},
+	"optTransfer": {
+		"message": "Share"
+	},
+	"optSyncTabs": {
+		"message": "Share tabs"
+	},
+	"optSyncBookmarks": {
+		"message": "Share bookmarks"
+	},
+	"optTransferOff": {
+		"message": "With everything switched off, this device’s files are deleted from the server and nothing is uploaded any more. You still see the lists of the other devices."
+	},
+	"popupSyncNow": {
+		"message": "Sync now"
+	},
+	"popupViewHistory": {
+		"message": "History"
+	},
+	"popupToday": {
+		"message": "Today"
+	},
+	"popupYesterday": {
+		"message": "Yesterday"
+	},
+	"popupNoHistory": {
+		"message": "This device has no history in the configured period."
+	},
+	"popupNoHistoryTransferred": {
+		"message": "This device does not share its history (switched off or older version of the extension)."
+	},
+	"optSyncHistory": {
+		"message": "Share history"
+	},
+	"optHistoryDays": {
+		"message": "History of the last … days"
+	},
+	"optHistoryMax": {
+		"message": "At most … links"
+	},
+	"optHistoryHelp": {
+		"message": "Each page appears once, with its last visit. Whichever limit is reached first applies (1–90 days, 1–5,000 links). The history is stored in a file of its own and shared at the sync interval; tabs and bookmarks never wait for it."
+	},
+	"popupSearch": {
+		"message": "Search"
+	},
+	"popupSearchPh": {
+		"message": "Search tabs, bookmarks and history …"
+	},
+	"popupNoHits": {
+		"message": "No matches."
+	},
+	"popupWindowN": {
+		"message": "Window $1"
+	},
+	"popupHistoryFolder": {
+		"message": "History $1"
+	},
+	"menuOpenTab": {
+		"message": "Open as tab"
+	},
+	"menuOpenTabs": {
+		"message": "Open all as tabs ($1)"
+	},
+	"menuOpenBackground": {
+		"message": "Open as background tab"
+	},
+	"menuOpenBackgroundAll": {
+		"message": "Open all as background tabs ($1)"
+	},
+	"menuOpenWindow": {
+		"message": "Open in new window"
+	},
+	"menuOpenWindowAll": {
+		"message": "Open all in new window ($1)"
+	},
+	"menuOpenPrivate": {
+		"message": "Open in private window"
+	},
+	"menuOpenPrivateAll": {
+		"message": "Open all in private window ($1)"
+	},
+	"menuCopyLink": {
+		"message": "Copy link"
+	},
+	"menuCopyLinks": {
+		"message": "Copy links ($1)"
+	},
+	"menuCopyText": {
+		"message": "Copy title and link (text)"
+	},
+	"menuCopyTextAll": {
+		"message": "Copy titles and links (text)"
+	},
+	"menuCopyMd": {
+		"message": "Copy title and link (Markdown)"
+	},
+	"menuCopyMdAll": {
+		"message": "Copy titles and links (Markdown)"
+	},
+	"menuImport": {
+		"message": "Import into bookmarks …"
+	},
+	"dlgCancel": {
+		"message": "Cancel"
+	},
+	"dlgOpen": {
+		"message": "Open"
+	},
+	"dlgOpenConfirm": {
+		"message": "Open $1 tabs?"
+	},
+	"dlgImportTitle": {
+		"message": "Into which of your bookmark folders?"
+	},
+	"dlgImport": {
+		"message": "Import"
+	},
+	"importDone": {
+		"message": "$1 imported, $2 skipped, $3 renamed."
+	},
+	"copied": {
+		"message": "Copied to the clipboard."
+	},
+	"err_incognito_failed": {
+		"message": "The private window could not be opened."
+	},
+	"err_open_failed": {
+		"message": "The window could not be opened."
+	},
+	"popupUnencrypted": {
+		"message": "This device uploads its list unencrypted. Because encryption is switched on here, it is not shown: it could come from someone who does not know the passphrase."
+	},
+	"optForgetPassphrase": {
+		"message": "Also forget the passphrase when logging out"
+	},
+	"optRememberPassphrase": {
+		"message": "Remember the passphrase permanently (off: only until the browser closes, then enter it again)"
+	},
+	"optHistoryNotice": {
+		"message": "The history of the chosen days is sent to your server and can be read there by anyone with access to the folder. With encryption switched on, it is stored encrypted only."
+	},
+	"optPlainWarning": {
+		"message": "Encryption is off: tabs, bookmarks and history are stored in plain text on the server. Device name, browser and system stay readable even with encryption."
+	},
+	"err_insecure_url": {
+		"message": "For security reasons only https:// servers are allowed (http:// only for localhost)."
+	},
+	"err_login_mismatch": {
+		"message": "Nextcloud pointed the login to a different address. Cancelled for security reasons."
+	},
+	"err_too_large": {
+		"message": "A file on the server is too large and was skipped."
+	}
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title data-i18n="extName"></title>
+	<script src="theme-init.js"></script>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body class="fys-tablistsync-popup">
+	<header class="fys-tablistsync-head">
+		<h1 data-i18n="extName"></h1>
+		<div class="fys-tablistsync-head-actions">
+			<button type="button" id="fys-tablistsync-search-toggle" class="fys-tablistsync-iconbtn" data-i18n-title="popupSearch" aria-label="" aria-pressed="false" aria-controls="fys-tablistsync-search"><svg class="fys-tablistsync-search-icon" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><circle cx="6.5" cy="6.5" r="4.75" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="10" y1="10" x2="14.5" y2="14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+			<button type="button" id="fys-tablistsync-sync" class="fys-tablistsync-iconbtn" data-i18n-title="popupSyncNow" aria-label=""><span class="fys-tablistsync-sync-icon" aria-hidden="true">⟳</span></button>
+			<button type="button" id="fys-tablistsync-settings" class="fys-tablistsync-iconbtn" data-i18n-title="popupSettings" aria-label="">⚙</button>
+		</div>
+	</header>
+	<div id="fys-tablistsync-search" class="fys-tablistsync-search" role="search" hidden>
+		<input type="search" id="fys-tablistsync-search-input" data-i18n-placeholder="popupSearchPh" autocomplete="off" spellcheck="false">
+	</div>
+	<div id="fys-tablistsync-notice"></div>
+	<nav id="fys-tablistsync-devices" class="fys-tablistsync-devices" role="tablist"></nav>
+	<nav id="fys-tablistsync-views" class="fys-tablistsync-views" role="tablist"></nav>
+	<main id="fys-tablistsync-panel" class="fys-tablistsync-panel" role="tabpanel"></main>
+	<script type="module" src="popup.js"></script>
+</body>
+</html>

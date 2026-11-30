@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title data-i18n="optTitle"></title>
+	<script src="theme-init.js"></script>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body class="fys-tablistsync-options">
+	<main class="fys-tablistsync-wrap">
+		<h1 data-i18n="optTitle"></h1>
+		<div id="fys-tablistsync-message" class="fys-tablistsync-message" role="status" aria-live="polite"></div>
+
+		<!-- Connection -->
+		<section class="fys-tablistsync-card">
+			<h2 data-i18n="optConnection"></h2>
+
+			<div id="fys-tablistsync-connected" hidden>
+				<p id="fys-tablistsync-connected-text"></p>
+				<label class="fys-tablistsync-check">
+					<input type="checkbox" id="fys-tablistsync-remove-own" checked>
+					<span data-i18n="optRemoveOwnOnLogout"></span>
+				</label>
+				<label class="fys-tablistsync-check">
+					<input type="checkbox" id="fys-tablistsync-forget-passphrase">
+					<span data-i18n="optForgetPassphrase"></span>
+				</label>
+				<div class="fys-tablistsync-actions">
+					<button type="button" id="fys-tablistsync-test" class="fys-tablistsync-button" data-i18n="optTest"></button>
+					<button type="button" id="fys-tablistsync-logout" class="fys-tablistsync-button" data-i18n="optLogout"></button>
+				</div>
+			</div>
+
+			<div id="fys-tablistsync-login">
+				<form id="fys-tablistsync-nc-form" autocomplete="off">
+					<label>
+						<span data-i18n="optNcUrl"></span>
+						<input type="text" name="url" required data-i18n-placeholder="optNcUrlPh">
+						<small data-i18n="optNcUrlHelp"></small>
+					</label>
+					<div class="fys-tablistsync-actions">
+						<button type="submit" class="fys-tablistsync-button is-primary" data-i18n="optNcConnect"></button>
+					</div>
+				</form>
+				<div id="fys-tablistsync-waiting" hidden>
+					<p class="fys-tablistsync-waiting" data-i18n="optNcWaiting"></p>
+					<div class="fys-tablistsync-actions">
+						<button type="button" id="fys-tablistsync-reopen" class="fys-tablistsync-button" data-i18n="optNcReopen"></button>
+						<button type="button" id="fys-tablistsync-cancel" class="fys-tablistsync-button" data-i18n="optNcCancel"></button>
+					</div>
+				</div>
+				<div id="fys-tablistsync-grant" hidden>
+					<p id="fys-tablistsync-grant-text"></p>
+					<button type="button" id="fys-tablistsync-grant-btn" class="fys-tablistsync-button is-primary" data-i18n="optGrant"></button>
+				</div>
+
+				<details class="fys-tablistsync-details">
+					<summary data-i18n="optOtherServer"></summary>
+					<form id="fys-tablistsync-dav-form" autocomplete="off">
+						<label>
+							<span data-i18n="optDavUrl"></span>
+							<input type="url" name="url" required placeholder="https://nas.example.com/webdav/">
+						</label>
+						<div class="fys-tablistsync-row">
+							<label>
+								<span data-i18n="optDavUser"></span>
+								<input type="text" name="user" required>
+							</label>
+							<label>
+								<span data-i18n="optDavPassword"></span>
+								<input type="password" name="password" required>
+							</label>
+						</div>
+						<div class="fys-tablistsync-actions">
+							<button type="submit" class="fys-tablistsync-button" data-i18n="optDavConnect"></button>
+						</div>
+					</form>
+				</details>
+			</div>
+		</section>
+
+		<!-- Device + encryption -->
+		<form id="fys-tablistsync-settings-form" class="fys-tablistsync-card" autocomplete="off">
+			<h2 data-i18n="optDevice"></h2>
+			<div class="fys-tablistsync-row">
+				<label>
+					<span data-i18n="optDeviceName"></span>
+					<input type="text" name="deviceName" maxlength="80">
+					<small data-i18n="optDeviceNameHelp"></small>
+				</label>
+				<label>
+					<span data-i18n="optInterval"></span>
+					<input type="number" name="intervalMinutes" min="1" max="120">
+				</label>
+			</div>
+			<fieldset class="fys-tablistsync-fieldset">
+				<legend data-i18n="optTransfer"></legend>
+				<label class="fys-tablistsync-check">
+					<input type="checkbox" name="syncTabs">
+					<span data-i18n="optSyncTabs"></span>
+				</label>
+				<label class="fys-tablistsync-check">
+					<input type="checkbox" name="syncBookmarks">
+					<span data-i18n="optSyncBookmarks"></span>
+				</label>
+				<label class="fys-tablistsync-check">
+					<input type="checkbox" name="syncHistory">
+					<span data-i18n="optSyncHistory"></span>
+				</label>
+				<div class="fys-tablistsync-row fys-tablistsync-history-limits">
+					<label>
+						<span data-i18n="optHistoryDays"></span>
+						<input type="number" name="historyDays" min="1" max="90">
+					</label>
+					<label>
+						<span data-i18n="optHistoryMax"></span>
+						<input type="number" name="historyMax" min="1" max="5000">
+					</label>
+				</div>
+				<small class="fys-tablistsync-muted" data-i18n="optHistoryHelp"></small>
+				<p id="fys-tablistsync-history-notice" class="fys-tablistsync-notice-box" data-i18n="optHistoryNotice" hidden></p>
+				<small id="fys-tablistsync-transfer-off" class="fys-tablistsync-muted" data-i18n="optTransferOff" hidden></small>
+			</fieldset>
+			<label>
+				<span data-i18n="optFolder"></span>
+				<input type="text" name="remoteFolder" pattern="[A-Za-z0-9._\-]+">
+				<small data-i18n="optFolderHelp"></small>
+			</label>
+
+			<h2 data-i18n="optAppearance"></h2>
+			<label>
+				<span data-i18n="optAppearanceLabel"></span>
+				<select name="appearance">
+					<option value="auto" data-i18n="optAppearanceAuto"></option>
+					<option value="light" data-i18n="optAppearanceLight"></option>
+					<option value="dark" data-i18n="optAppearanceDark"></option>
+				</select>
+				<small data-i18n="optAppearanceHelp"></small>
+			</label>
+
+			<h2 data-i18n="optEncryption"></h2>
+			<label class="fys-tablistsync-check">
+				<input type="checkbox" name="encrypt">
+				<span data-i18n="optEncrypt"></span>
+			</label>
+			<label>
+				<span data-i18n="optPassphrase"></span>
+				<input type="password" name="passphrase" minlength="10">
+				<small data-i18n="optPassphraseHelp"></small>
+			</label>
+			<label class="fys-tablistsync-check">
+				<input type="checkbox" name="rememberPassphrase">
+				<span data-i18n="optRememberPassphrase"></span>
+			</label>
+			<p id="fys-tablistsync-plain-warning" class="fys-tablistsync-notice-box" data-i18n="optPlainWarning" hidden></p>
+			<div class="fys-tablistsync-actions">
+				<button type="submit" class="fys-tablistsync-button is-primary" data-i18n="optSave"></button>
+			</div>
+		</form>
+
+		<!-- Maintenance -->
+		<section class="fys-tablistsync-card">
+			<h2 data-i18n="optMaintenance"></h2>
+			<p id="fys-tablistsync-status" class="fys-tablistsync-muted"></p>
+			<p class="fys-tablistsync-muted"><span data-i18n="optDeviceId"></span> <code id="fys-tablistsync-device-id"></code></p>
+			<div class="fys-tablistsync-actions">
+				<button type="button" id="fys-tablistsync-sync" class="fys-tablistsync-button" data-i18n="optSyncNow"></button>
+				<button type="button" id="fys-tablistsync-new-id" class="fys-tablistsync-button" data-i18n="optNewId"></button>
+			</div>
+			<small class="fys-tablistsync-muted" data-i18n="optNewIdHelp"></small>
+		</section>
+	</main>
+	<script type="module" src="options.js"></script>
+</body>
+</html>

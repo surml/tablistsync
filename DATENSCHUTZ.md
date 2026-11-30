@@ -1,6 +1,6 @@
 # Datenschutzerklärung – Tab-List Sync (WebDAV)
 
-*Entwurf, Stand 30. November 2026. Platzhalter in [eckigen Klammern] vor der Veröffentlichung ausfüllen.*
+*Stand: 30. November 2026*
 
 ## Kurz gesagt
 
@@ -8,7 +8,7 @@ Tab-List Sync überträgt Daten ausschließlich an den Server, den du selbst ein
 
 ## Entwickler und Verantwortung
 
-Entwickler der Erweiterung: furioSys, [Name], Kontakt: [E-Mail-Adresse].
+Entwickler der Erweiterung: furioSys, Kontakt: admin@furiosys.at.
 
 Die Erweiterung überträgt keine Daten an den Entwickler. Sie verbindet sich ausschließlich mit dem Server, den du selbst einträgst. Für diesen Server und die dort gespeicherten Daten bist du selbst verantwortlich bzw. der Betreiber, den du dafür gewählt hast (z. B. dein Nextcloud-Anbieter). Das betrifft auch Zugriffsrechte, Sicherungen und die Löschung.
 
@@ -43,7 +43,7 @@ Die Erweiterung sendet keine Daten an furioSys oder Dritte. Die Daten werden nic
 
 ## Deine Rechte
 
-Da furioSys keine personenbezogenen Daten aus der Erweiterung erhält, gibt es bei furioSys nichts, worüber Auskunft erteilt oder was gelöscht werden könnte. Für Daten auf deinem Server wende dich an dessen Betreiber. Bei Fragen erreichst du furioSys unter [E-Mail-Adresse].
+Da furioSys keine personenbezogenen Daten aus der Erweiterung erhält, gibt es bei furioSys nichts, worüber Auskunft erteilt oder was gelöscht werden könnte. Für Daten auf deinem Server wende dich an dessen Betreiber. Bei Fragen erreichst du furioSys unter admin@furiosys.at.
 
 ## Änderungen
 
@@ -53,11 +53,11 @@ Da furioSys keine personenbezogenen Daten aus der Erweiterung erhält, gibt es b
 
 # Privacy Policy – Tab-List Sync (WebDAV)
 
-*Draft, as of 30 November 2026. Fill in the placeholders in [square brackets] before publishing.*
+*As of 30 November 2026*
 
 **In short:** Tab-List Sync sends data only to the server you enter yourself (your Nextcloud or another WebDAV server). furioSys receives no data, runs no server for the extension and uses no analytics, advertising or tracking services.
 
-**Developer and responsibility:** furioSys, [name], contact: [email address]. The extension transfers no data to the developer. It connects only to the server you enter yourself. You, or the operator you chose (e.g. your Nextcloud provider), are responsible for that server and the data stored there, including access rights, backups and deletion.
+**Developer and responsibility:** furioSys, contact: admin@furiosys.at. The extension transfers no data to the developer. It connects only to the server you enter yourself. You, or the operator you chose (e.g. your Nextcloud provider), are responsible for that server and the data stored there, including access rights, backups and deletion.
 
 **Data processed:** addresses and titles of open tabs (private windows excluded), bookmarks, browsing history of the chosen days (off by default), favicons from the browser cache, device name, browser, operating system, device ID and time of the last change. These go to your server only. Server address, user name, password or app password, passphrase, derived keys, settings and the cache of other devices' lists stay local in the browser profile (the passphrase optionally only until the browser closes). You choose in the settings what is transferred.
 
@@ -67,4 +67,4 @@ Da furioSys keine personenbezogenen Daten aus der Erweiterung erhält, gibt es b
 
 **Deletion:** logging out removes the connection, cache and derived keys, optionally the device's files on the server and the passphrase, and revokes the Nextcloud app password. Switching a transfer off deletes the matching file on the server. Removing the extension deletes all local data; delete the `tab-list-sync` folder on your server yourself.
 
-**Contact:** [email address].
+**Contact:** admin@furiosys.at.

@@ -4,6 +4,8 @@ Browser-Erweiterung für Chromium-Browser (Vivaldi, Chrome, Edge, Brave), die of
 
 Hersteller: furioSys · Version 2.3.0.4
 
+Dieses Projekt wurde mit Unterstützung von KI (Claude von Anthropic) entwickelt.
+
 ## Aufbau
 
 | Pfad | Inhalt |

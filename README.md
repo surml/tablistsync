@@ -9,7 +9,7 @@ Hersteller: furioSys · Version 2.3.0.3
 | Pfad | Inhalt |
 | --- | --- |
 | `fys-tablistsync/` | die Erweiterung, genau so wie im Release-ZIP; Bedienungsanleitung in `fys-tablistsync/README.md` |
-| `tests/` | Unit-Tests (`node tests/unit.mjs`) und Browser-Test mit nachgebauter Nextcloud (`python3 tests/e2e.py`, braucht Playwright und Chrome; Pfad über `FYS_CHROME`) |
+| `tests/` | Unit-Tests ohne Browser und ohne externe Dienste (`node tests/unit.mjs`, nur Node.js nötig) |
 | `DATENSCHUTZ.md` | Datenschutzerklärung (Deutsch und Englisch) |
 
 ## Installation

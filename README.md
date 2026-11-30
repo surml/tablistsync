@@ -52,7 +52,7 @@ Die Lupe durchsucht alle Geräte und Ansichten, die Zahlen zeigen die Treffer. E
 <img src="docs/07-kontextmenue.png" alt="Kontextmenü eines Eintrags" width="270">
 </p>
 
-Die ausführliche Anleitung steht in [`fys-tablistsync/README.md`](fys-tablistsync/README.md). Alle Bildschirmfotos zeigen erfundene Beispieldaten.
+Die ausführliche Anleitung steht in [`fys-tablistsync/README.md`](fys-tablistsync/README.md).
 
 ## Datenschutz
 

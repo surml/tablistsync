@@ -2,7 +2,7 @@
 
 Zeigt die offenen Tabs, die Lesezeichen und den Verlauf deiner anderen Geräte als Liste – über deine eigene Nextcloud oder einen WebDAV-Server, optional verschlüsselt. Nichts wird **gespiegelt**: Du entscheidest selbst, was du öffnest.
 
-Hersteller: furioSys · Version 2.3.0.3 · Lizenz: GPL-3.0-or-later (siehe `LICENSE`)
+Hersteller: furioSys · Version 2.3.0.4 · Lizenz: GPL-3.0-or-later (siehe `LICENSE`)
 
 ## Installation (Vivaldi, Windows/Linux/macOS)
 
@@ -11,9 +11,7 @@ Hersteller: furioSys · Version 2.3.0.3 · Lizenz: GPL-3.0-or-later (siehe `LICE
 3. **Entpackte Erweiterung laden** wählen und den Ordner mit der `manifest.json` auswählen.
 4. Auf jedem weiteren Gerät wiederholen.
 
-**Update:** Den Ordner `fys-tablistsync` aus der neuen ZIP über den bestehenden Ordner kopieren (überschreiben), dann in `vivaldi://extensions` bei der Erweiterung auf **Neu laden** klicken. Die Einstellungen bleiben erhalten. Wichtig: immer am selben Ort überschreiben – der Browser leitet die Kennung einer entpackten Erweiterung vom Ordnerpfad ab. Ein anderer Ordner gilt als neue Erweiterung: Einstellungen und Anmeldung fehlen dann, und das Gerät erscheint bei den anderen als neues Gerät. Ab 2.0 braucht die Erweiterung zusätzlich das Recht, Lesezeichen zu lesen, ab 2.1 den Verlauf.
-
-**Neu in 2.3.0.2 (Sicherheit):** Nur noch Server mit `https://` (`http://` nur für `localhost` und `127.0.0.1`). Eine bestehende Verbindung über `http://` funktioniert nicht mehr: abmelden und mit `https://` neu verbinden. Bei eingeschalteter Verschlüsselung werden unverschlüsselte Listen anderer Geräte nicht mehr angezeigt. Der Verlauf ist bei neuen Installationen ab Werk aus. Die Passphrase kann auf Wunsch nur bis zum Schließen des Browsers gemerkt werden.
+**Update:** Den Ordner `fys-tablistsync` aus der neuen ZIP über den bestehenden Ordner kopieren (überschreiben), dann in `vivaldi://extensions` bei der Erweiterung auf **Neu laden** klicken. Die Einstellungen bleiben erhalten. Wichtig: immer am selben Ort überschreiben – der Browser leitet die Kennung einer entpackten Erweiterung vom Ordnerpfad ab. Ein anderer Ordner gilt als neue Erweiterung: Einstellungen und Anmeldung fehlen dann, und das Gerät erscheint bei den anderen als neues Gerät.
 
 ## Einrichtung
 
@@ -67,14 +65,13 @@ Im Ordner `tab-list-sync/` liegt **pro Gerät eine JSON-Datei**, benannt nach de
 }
 ```
 
-`inhalt` sagt, was das Gerät überträgt; Geräte mit Version 1.x haben das Feld nicht und übertragen nur Tabs. Ist die Verschlüsselung eingeschaltet, bleiben `geraet`, `aktualisiert` und `inhalt` lesbar. Tabs, Lesezeichen und Icons stehen dann verschlüsselt in `daten` (AES-256-GCM, Schlüssel per PBKDF2 aus der Passphrase).
+`inhalt` sagt, was das Gerät überträgt. Ist die Verschlüsselung eingeschaltet, bleiben `geraet`, `aktualisiert` und `inhalt` lesbar. Tabs, Lesezeichen und Icons stehen dann verschlüsselt in `daten` (AES-256-GCM, Schlüssel per PBKDF2 aus der Passphrase).
 
 ## Gut zu wissen
 
 - **Farben:** „Wie Browser bzw. System“ übernimmt hell/dunkel und die Akzentfarbe des Systems. Die individuellen Farben eines Vivaldi-Themes gibt Vivaldi nicht an Erweiterungen weiter.
 - **Arbeitsbereiche:** Aktuelle Vivaldi-Versionen zeigen Erweiterungen nur die Tabs des **Standard-Arbeitsbereichs**. Nur diese werden übertragen, als **eine Kachel pro Fenster**; das zuletzt aktive Fenster steht zuerst. Sobald Vivaldi eine Schnittstelle für Arbeitsbereiche anbietet, wird die Erweiterung angepasst.
 - **Lesezeichen:** Übertragen werden alle Ordner außer dem Vivaldi-Papierkorb (erkannt am Namen „Papierkorb“/„Trash“). Bookmarklets (`javascript:`), interne Adressen und Trennlinien werden ausgelassen, leere Ordner nicht angezeigt. Kurznamen (Nicknames) und Beschreibungen von Vivaldi-Lesezeichen gibt Vivaldi nicht an Erweiterungen weiter; Speed Dials erscheinen als normale Ordner. Icons gibt es nur für Seiten, die ein Gerät schon besucht hat.
-- **Ältere Geräte:** Geräte mit Version 1.x zeigen weiter die Tabs; ihr Reiter „Lesezeichen“ meldet „überträgt keine Lesezeichen“, Geräte vor 2.1 beim Reiter „Verlauf“ „überträgt keinen Verlauf“.
 - **Kein Upload beim Beenden.** Der Stand auf dem Server ist aber höchstens etwa 30 Sekunden alt.
 - **Verschlüsselung:** AES-256-GCM, Schlüssel per PBKDF2-SHA-256 (600 000 Iterationen) aus der Passphrase. Ohne Verschlüsselung liegen Tabs, Lesezeichen und Verlauf im Klartext auf dem Server. Gerätename, Browser, System und Zeitpunkt sind immer lesbar. Ist die Verschlüsselung an, zeigt die Erweiterung nur Listen anderer Geräte, die mit derselben Passphrase verschlüsselt sind.
 - **App-Passwort und Passphrase** liegen, wie bei jeder Erweiterung, im Browserprofil. Wer möchte, lässt die Passphrase nur bis zum Schließen des Browsers merken und gibt sie danach neu ein. Beim Abmelden werden die abgeleiteten Schlüssel gelöscht, auf Wunsch auch die Passphrase. Das App-Passwort kannst du in der Nextcloud unter *Persönliche Einstellungen → Sicherheit* jederzeit widerrufen. **Abmelden** in der Erweiterung widerruft es automatisch.

@@ -94,7 +94,6 @@ h2 { font-size: 15px; margin: 0 0 0.6rem; }
 .fys-tablistsync-button.is-primary { background: var(--fys-tablistsync-accent); border-color: var(--fys-tablistsync-accent); color: var(--fys-tablistsync-accent-fg); }
 .fys-tablistsync-button.is-primary:hover { opacity: 0.88; }
 
-.fys-tablistsync-linkbtn { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
 
 .fys-tablistsync-iconbtn {
 	font-size: 16px; line-height: 1; color: var(--fys-tablistsync-muted);
@@ -156,7 +155,6 @@ mark.fys-tablistsync-hit { background: none; color: inherit; font-weight: 700; }
 }
 .fys-tablistsync-device:hover { color: var(--fys-tablistsync-fg); }
 .fys-tablistsync-device.is-selected { flex-shrink: 0; max-width: none; color: var(--fys-tablistsync-fg); border-bottom-color: var(--fys-tablistsync-accent); font-weight: 600; }
-.fys-tablistsync-device.is-inactive { opacity: 0.5; }
 
 /* Views below the device tabs: Tabs | Lesezeichen (smaller, pill style; accent, never red) */
 .fys-tablistsync-views { display: flex; gap: 4px; padding: 6px 8px 0; }
@@ -228,7 +226,6 @@ mark.fys-tablistsync-hit { background: none; color: inherit; font-weight: 700; }
 	padding: 8px 4px 10px; margin-top: 4px; border-top: 1px solid var(--fys-tablistsync-line);
 	font-size: 11px; color: var(--fys-tablistsync-muted);
 }
-.fys-tablistsync-inactive { color: var(--fys-tablistsync-error); }
 
 /* ---------------- Options ---------------- */
 
@@ -237,6 +234,16 @@ mark.fys-tablistsync-hit { background: none; color: inherit; font-weight: 700; }
 .fys-tablistsync-wrap > h1 { font-size: 20px; margin-bottom: 12px; }
 .fys-tablistsync-card { background: var(--fys-tablistsync-bg); border: 1px solid var(--fys-tablistsync-line); border-radius: 10px; padding: 16px 18px; margin: 14px 0; }
 .fys-tablistsync-card h2:not(:first-child) { margin-top: 1.2rem; }
+.fys-tablistsync-card h3 { font-size: 14px; margin: 1.2rem 0 0.25rem; }
+
+/* Detected devices (Status & maintenance) */
+.fys-tablistsync-devices { margin-top: 0.6rem; overflow-x: auto; }
+.fys-tablistsync-devices-table { width: 100%; border-collapse: collapse; }
+.fys-tablistsync-devices-table th, .fys-tablistsync-devices-table td { text-align: left; padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--fys-tablistsync-line); vertical-align: middle; }
+.fys-tablistsync-devices-table th { font-weight: 500; color: var(--fys-tablistsync-muted); font-size: 12px; }
+.fys-tablistsync-devices-table code { font-size: 12px; word-break: break-all; }
+.fys-tablistsync-devices-table tr.is-own td:first-child { font-weight: 600; }
+.fys-tablistsync-devices-action { text-align: right; white-space: nowrap; }
 
 label { display: block; margin: 0.6rem 0; }
 label > span { display: block; font-weight: 500; margin-bottom: 0.25rem; }

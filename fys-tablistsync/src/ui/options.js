@@ -7,6 +7,7 @@
  */
 
 import { fysTablistsyncApi as api } from '../core/browser.js';
+import { fysTablistsyncHooks as hooks } from '../core/hooks.js';
 import { FysTablistsyncWebdav } from '../core/webdav.js';
 import {
 	fysNextcloudBase,
@@ -295,6 +296,100 @@ async function fysShowStatus() {
 	}
 	$( 'status' ).textContent = parts.join( ' · ' );
 	$( 'device-id' ).textContent = await fysGetDeviceId();
+	await fysShowDevices();
+}
+
+/* ------------------------------------------------------------------ */
+/* Detected devices                                                    */
+/* ------------------------------------------------------------------ */
+
+/** "today" / "1 day" / "n days" since a time stamp, "–" if unknown. */
+function fysDaysText( ts ) {
+	if ( ! ts ) {
+		return '–';
+	}
+	const days = Math.max( 0, Math.floor( ( Date.now() - ts ) / 86400000 ) );
+	if ( days === 0 ) {
+		return fysT( 'optDaysToday' );
+	}
+	return days === 1 ? fysT( 'optDaysOne' ) : fysT( 'optDaysMany', [ String( days ) ] );
+}
+
+/**
+ * All devices known from the list and history caches, plus this device.
+ *
+ * @return {Promise<Array>} [ { id, name, updated, own } ], this device first, then by name.
+ */
+async function fysKnownDevices() {
+	const cache = await fysGetLocal( KEYS.cache, null );
+	const history = await fysGetLocal( KEYS.historyCache, null );
+	const ownId = await fysGetDeviceId();
+	const map = new Map();
+	for ( const source of [ cache, history ] ) {
+		for ( const [ id, d ] of Object.entries( ( source && source.devices ) || {} ) ) {
+			if ( ! d || id === ownId ) {
+				continue;
+			}
+			const head = d.head || {};
+			const known = map.get( id ) || { id, name: '', updated: 0, own: false };
+			known.name = known.name || head.name || '';
+			known.updated = Math.max( known.updated, Number( head.aktualisiert ) || 0 );
+			map.set( id, known );
+		}
+	}
+	const others = [ ...map.values() ].sort( ( a, b ) => ( a.name || a.id ).localeCompare( b.name || b.id, undefined, { sensitivity: 'base' } ) );
+	const up = await fysGetLocal( KEYS.uploadState, {} );
+	const own = { id: ownId, name: await fysDeviceName( await fysGetSettings() ), updated: up.at || 0, own: true };
+	return hooks.applyFilters( 'fys_tablistsync_options_devices', [ own, ...others ] );
+}
+
+async function fysRemoveDeviceClick( device ) {
+	const label = device.name || device.id;
+	if ( ! window.confirm( fysT( 'optDevicesRemoveConfirm', [ label ] ) ) ) {
+		return;
+	}
+	try {
+		await fysSend( 'fys_tablistsync_remove_device', { id: device.id } );
+		fysMessage( fysT( 'optDevicesRemoved', [ label ] ) );
+	} catch ( err ) {
+		fysMessage( fysErrorText( err ), 'error' );
+	}
+	await fysShowDevices();
+}
+
+async function fysShowDevices() {
+	const devices = await fysKnownDevices();
+	const rows = devices.map( ( d ) =>
+		fysEl(
+			'tr',
+			{ class: d.own ? 'is-own' : null },
+			fysEl( 'td', {}, d.name || '–' ),
+			fysEl( 'td', {}, fysEl( 'code', {}, d.id ) ),
+			fysEl( 'td', {}, fysDaysText( d.updated ) ),
+			fysEl(
+				'td',
+				{ class: 'fys-tablistsync-devices-action' },
+				d.own
+					? fysEl( 'span', { class: 'fys-tablistsync-muted' }, fysT( 'optDevicesThis' ) )
+					: fysEl( 'button', { type: 'button', class: 'fys-tablistsync-button', onclick: () => fysRemoveDeviceClick( d ) }, fysT( 'optDevicesRemove' ) )
+			)
+		)
+	);
+	const table = fysEl(
+		'table',
+		{ class: 'fys-tablistsync-devices-table' },
+		fysEl(
+			'thead',
+			{},
+			fysEl( 'tr', {}, fysEl( 'th', {}, fysT( 'optDevicesName' ) ), fysEl( 'th', {}, fysT( 'optDevicesId' ) ), fysEl( 'th', {}, fysT( 'optDevicesInactive' ) ), fysEl( 'td', {} ) )
+		),
+		fysEl( 'tbody', {}, rows )
+	);
+	const nodes = [ table ];
+	if ( ! devices.some( ( d ) => ! d.own ) ) {
+		nodes.push( fysEl( 'p', { class: 'fys-tablistsync-muted' }, fysT( 'optDevicesNone' ) ) );
+	}
+	$( 'devices' ).replaceChildren( ...nodes );
 }
 
 $( 'sync' ).addEventListener( 'click', async () => {
@@ -318,7 +413,7 @@ $( 'new-id' ).addEventListener( 'click', async () => {
 } );
 
 api.storage.onChanged.addListener( ( changes, area ) => {
-	if ( area === 'local' && ( changes[ KEYS.uploadState ] || changes[ KEYS.cache ] ) ) {
+	if ( area === 'local' && ( changes[ KEYS.uploadState ] || changes[ KEYS.cache ] || changes[ KEYS.historyCache ] ) ) {
 		fysShowStatus();
 	}
 } );

@@ -358,7 +358,7 @@ export function fysRemoteFiles( entries, ownId ) {
 		.slice( 0, FYS_TABLISTSYNC_REMOTE_LIMITS.devices );
 }
 
-/** Delete the files (list + history) of another (inactive) device from the server. */
+/** Delete the files (list + history) of another device from the server. */
 export async function fysRemoveDevice( id ) {
 	if ( ! FYS_DEVICE_ID.test( String( id ) ) ) {
 		throw fysErr( 'invalid_file', 'Invalid device id.' );

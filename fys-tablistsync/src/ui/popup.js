@@ -42,14 +42,6 @@ const fysState = {
 /* Helpers                                                             */
 /* ------------------------------------------------------------------ */
 
-function fysDaysSince( ts ) {
-	return ts ? Math.floor( ( Date.now() - ts ) / 86400000 ) : Infinity;
-}
-
-function fysIsInactive( device ) {
-	return fysDaysSince( device.head && device.head.aktualisiert ) >= fysState.settings.inactiveDays;
-}
-
 /**
  * Devices from the list cache, plus devices that only share their history
  * (tabs and bookmarks switched off → no list file, but a history file).
@@ -582,28 +574,6 @@ async function fysRenderPanel( id, device ) {
 	const stand = source && source.head ? source.head.aktualisiert : head.aktualisiert;
 	const meta = [ fysT( 'popupUpdated', [ fysFormatTime( stand ) ] ), head.browser, head.system ].filter( Boolean ).join( ' · ' );
 	const footer = fysEl( 'footer', { class: 'fys-tablistsync-foot' }, fysEl( 'span', {}, meta ) );
-	if ( fysIsInactive( device ) ) {
-		footer.append(
-			fysEl( 'span', { class: 'fys-tablistsync-inactive' }, fysT( 'popupInactive', [ String( fysDaysSince( head.aktualisiert ) ) ] ) ),
-			fysEl(
-				'button',
-				{
-					type: 'button',
-					class: 'fys-tablistsync-linkbtn',
-					onclick: async () => {
-						if ( window.confirm( fysT( 'popupRemoveConfirm', [ head.name ] ) ) ) {
-							try {
-								await fysSend( 'fys_tablistsync_remove_device', { id } );
-							} catch ( err ) {
-								fysShowNotice( fysErrorText( err ), true );
-							}
-						}
-					},
-				},
-				fysT( 'popupRemove' )
-			)
-		);
-	}
 	$panel.append( footer );
 }
 
@@ -716,7 +686,7 @@ async function fysRenderNow() {
 					type: 'button',
 					role: 'tab',
 					'aria-selected': selected ? 'true' : 'false',
-					class: 'fys-tablistsync-device' + ( selected ? ' is-selected' : '' ) + ( fysIsInactive( device ) ? ' is-inactive' : '' ) + ( hits === 0 ? ' is-nohits' : '' ),
+					class: 'fys-tablistsync-device' + ( selected ? ' is-selected' : '' ) + ( hits === 0 ? ' is-nohits' : '' ),
 					title: `${ device.head.name } · ${ fysFormatTime( device.head.aktualisiert ) }`,
 					onclick: () => {
 						fysState.selected = id;

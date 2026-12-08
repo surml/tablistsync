@@ -26,15 +26,6 @@
 	"popupUpdated": {
 		"message": "Stand: $1"
 	},
-	"popupInactive": {
-		"message": "seit $1 Tagen inaktiv"
-	},
-	"popupRemoveConfirm": {
-		"message": "„$1“ aus der Liste und vom Server entfernen? Meldet sich das Gerät wieder, erscheint es erneut."
-	},
-	"popupRemove": {
-		"message": "Entfernen"
-	},
 	"popupNotConnected": {
 		"message": "Noch nicht mit deiner Nextcloud verbunden."
 	},
@@ -202,6 +193,45 @@
 	},
 	"optNewIdHelp": {
 		"message": "Nur nötig, wenn du ein Browserprofil auf einen anderen Rechner kopiert hast – sonst überschreiben sich beide gegenseitig."
+	},
+	"optDevices": {
+		"message": "Erkannte Geräte"
+	},
+	"optDevicesHelp": {
+		"message": "Alle Geräte, deren Dateien im Serverordner liegen. Entfernen löscht Liste und Verlauf des Geräts vom Server; meldet sich das Gerät wieder, erscheint es erneut."
+	},
+	"optDevicesName": {
+		"message": "Name"
+	},
+	"optDevicesId": {
+		"message": "ID"
+	},
+	"optDevicesInactive": {
+		"message": "Inaktiv seit"
+	},
+	"optDevicesThis": {
+		"message": "dieses Gerät"
+	},
+	"optDevicesNone": {
+		"message": "Noch keine anderen Geräte gefunden."
+	},
+	"optDevicesRemove": {
+		"message": "Entfernen"
+	},
+	"optDevicesRemoveConfirm": {
+		"message": "„$1“ aus der Liste und vom Server entfernen? Meldet sich das Gerät wieder, erscheint es erneut."
+	},
+	"optDevicesRemoved": {
+		"message": "„$1“ wurde entfernt."
+	},
+	"optDaysToday": {
+		"message": "heute"
+	},
+	"optDaysOne": {
+		"message": "1 Tag"
+	},
+	"optDaysMany": {
+		"message": "$1 Tagen"
 	},
 	"optNewIdConfirm": {
 		"message": "Neue Geräte-ID erzeugen? Die alte Datei dieses Geräts wird vom Server gelöscht."

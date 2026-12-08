@@ -26,15 +26,6 @@
 	"popupUpdated": {
 		"message": "As of $1"
 	},
-	"popupInactive": {
-		"message": "inactive for $1 days"
-	},
-	"popupRemoveConfirm": {
-		"message": "Remove “$1” from the list and the server? If the device syncs again, it reappears."
-	},
-	"popupRemove": {
-		"message": "Remove"
-	},
 	"popupNotConnected": {
 		"message": "Not connected to your Nextcloud yet."
 	},
@@ -202,6 +193,45 @@
 	},
 	"optNewIdHelp": {
 		"message": "Only needed if you copied a browser profile to another computer – otherwise both overwrite each other."
+	},
+	"optDevices": {
+		"message": "Detected devices"
+	},
+	"optDevicesHelp": {
+		"message": "All devices whose files are in the server folder. Remove deletes the device’s list and history from the server; if the device syncs again, it reappears."
+	},
+	"optDevicesName": {
+		"message": "Name"
+	},
+	"optDevicesId": {
+		"message": "ID"
+	},
+	"optDevicesInactive": {
+		"message": "Inactive for"
+	},
+	"optDevicesThis": {
+		"message": "this device"
+	},
+	"optDevicesNone": {
+		"message": "No other devices found yet."
+	},
+	"optDevicesRemove": {
+		"message": "Remove"
+	},
+	"optDevicesRemoveConfirm": {
+		"message": "Remove “$1” from the list and the server? If the device syncs again, it reappears."
+	},
+	"optDevicesRemoved": {
+		"message": "“$1” was removed."
+	},
+	"optDaysToday": {
+		"message": "less than a day"
+	},
+	"optDaysOne": {
+		"message": "1 day"
+	},
+	"optDaysMany": {
+		"message": "$1 days"
 	},
 	"optNewIdConfirm": {
 		"message": "Generate a new device ID? This device's old file is deleted from the server."

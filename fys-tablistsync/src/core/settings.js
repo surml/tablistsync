@@ -38,7 +38,6 @@ export const FYS_TABLISTSYNC_DEFAULTS = Object.freeze( {
 	passphrase: '',
 	rememberPassphrase: true,
 	appearance: 'auto',
-	inactiveDays: 7,
 	heartbeatHours: 6,
 	syncTabs: true,
 	syncBookmarks: true,

@@ -2,7 +2,7 @@
 
 Zeigt die offenen Tabs, die Lesezeichen und den Verlauf deiner anderen Geräte als Liste – über deine eigene Nextcloud oder einen WebDAV-Server, optional verschlüsselt. Nichts wird **gespiegelt**: Du entscheidest selbst, was du öffnest.
 
-Hersteller: furioSys · Version 2.3.0.4 · Lizenz: GPL-3.0-or-later (siehe `LICENSE`)
+Hersteller: furioSys · Version 2.4.0 · Lizenz: GPL-3.0-or-later (siehe `LICENSE`)
 
 ## Installation (Vivaldi, Windows/Linux/macOS)
 
@@ -35,7 +35,6 @@ Andere WebDAV-Server (NAS usw.) richtest du unter „Anderer WebDAV-Server“ mi
 - **Graues, blasses Icon:** Das andere Gerät kannte für die Seite kein Icon; angezeigt wird das Icon aus deinem eigenen Browser.
 - **Klick auf einen Eintrag:** Er öffnet sich als neuer Tab.
 - **Strg-Klick oder Mittelklick:** Der Tab öffnet sich im Hintergrund, die Liste bleibt offen.
-- **Grauer Reiter:** Das Gerät war länger als 7 Tage nicht aktiv. Unten im Reiter kannst du es entfernen.
 
 Hochgeladen wird alle 5 Minuten (einstellbar) und 30 Sekunden nach der letzten Tab- oder Lesezeichen-Änderung, aber nur, wenn sich etwas geändert hat. Der Verlauf liegt in einer eigenen Datei (`tab-list-sync/verlauf/<Geräte-ID>.json`) und wird nur im Intervall, über „Jetzt synchronisieren“ und 30 Sekunden nach dem Löschen von Verlauf übertragen; Tabs und Lesezeichen warten nie auf ihn. Ein Lebenszeichen gibt es mindestens alle 6 Stunden.
 
@@ -76,6 +75,7 @@ Im Ordner `tab-list-sync/` liegt **pro Gerät eine JSON-Datei**, benannt nach de
 - **Verschlüsselung:** AES-256-GCM, Schlüssel per PBKDF2-SHA-256 (600 000 Iterationen) aus der Passphrase. Ohne Verschlüsselung liegen Tabs, Lesezeichen und Verlauf im Klartext auf dem Server. Gerätename, Browser, System und Zeitpunkt sind immer lesbar. Ist die Verschlüsselung an, zeigt die Erweiterung nur Listen anderer Geräte, die mit derselben Passphrase verschlüsselt sind.
 - **App-Passwort und Passphrase** liegen, wie bei jeder Erweiterung, im Browserprofil. Wer möchte, lässt die Passphrase nur bis zum Schließen des Browsers merken und gibt sie danach neu ein. Beim Abmelden werden die abgeleiteten Schlüssel gelöscht, auf Wunsch auch die Passphrase. Das App-Passwort kannst du in der Nextcloud unter *Persönliche Einstellungen → Sicherheit* jederzeit widerrufen. **Abmelden** in der Erweiterung widerruft es automatisch.
 - **Profil kopiert?** Dann unter *Status & Wartung* eine **neue Geräte-ID** erzeugen.
+- **Altes Gerät loswerden?** Unter *Status & Wartung* stehen alle erkannten Geräte mit Name, ID und den Tagen seit der letzten Meldung. **Entfernen** löscht Liste und Verlauf des Geräts vom Server (nach Rückfrage); meldet es sich wieder, erscheint es erneut. Das eigene Gerät ist als „dieses Gerät“ markiert und wird über **Abmelden** entfernt.
 - **Wenn etwas nicht klappt:** In `vivaldi://extensions` bei der Erweiterung auf **Service Worker** klicken, die roten Zeilen aus der Konsole kopieren und der Fehlermeldung beilegen.
 - **Weitere Chromium-Browser** (Chrome, Edge, Brave) funktionieren auch, dort ohne Arbeitsbereiche. Android und iOS werden nicht unterstützt.
 
@@ -87,6 +87,7 @@ Im Ordner `tab-list-sync/` liegt **pro Gerät eine JSON-Datei**, benannt nach de
 | `fys_tablistsync_device_doc` | Filter | Gerätedatei vor dem Hochladen anpassen |
 | `fys_tablistsync_device_loaded` | Filter | geladene Liste eines anderen Geräts anpassen |
 | `fys_tablistsync_popup_devices` | Filter | Geräte und Reihenfolge im Erweiterungsfenster |
+| `fys_tablistsync_options_devices` | Filter | Geräteliste unter „Status & Wartung“ in den Einstellungen |
 | `fys_tablistsync_bookmark_include` | Filter | einzelnes Lesezeichen oder ganzen Ordner vom Hochladen ausschließen |
 | `fys_tablistsync_bookmarks_tree` | Filter | gesammelten Lesezeichenbaum vor dem Hochladen anpassen |
 | `fys_tablistsync_popup_views` | Filter | Ansichten unter dem Geräte-Reiter (Tabs, Lesezeichen) und Reihenfolge |

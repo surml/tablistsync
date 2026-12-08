@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-<rect x="2" y="2" width="124" height="124" rx="28" fill="#1f1f22"/>
-<path d="M58 24 l5.5-8 a5 5 0 0 1 4.1-2.2 h21.8 a5 5 0 0 1 4.1 2.2 l5.5 8z" fill="#b9b9c2"/>
-<path d="M14 30 a16 16 0 0 1 16-16 h20 l7.5 10 h40.5 a16 16 0 0 1 16 16 v58 a16 16 0 0 1-16 16 H30 a16 16 0 0 1-16-16z" fill="#fff"/>
-<g stroke="#2f6fde" stroke-width="9.5" stroke-linecap="round" fill="none"><path d="M40.09 66.91 A24 24 0 0 1 77.07 48.87"/><path d="M87.91 71.09 A24 24 0 0 1 50.93 89.13"/></g>
-<g fill="#2f6fde" stroke="#2f6fde" stroke-width="2.5" stroke-linejoin="round"><path d="M83.33 39.23 L84.13 55.93 L70.81 58.52 z"/><path d="M44.67 98.77 L43.87 82.07 L57.19 79.48 z"/></g>
-</svg>
+<g transform="translate(64 64) scale(0.97) translate(-64 -64)">
+<path d="M62 21 l6.5-9.5 a5 5 0 0 1 4.1-2.2 h26.8 a5 5 0 0 1 4.1 2.2 l6.5 9.5z" fill="#c4c4cb" stroke="#c4c4cb" stroke-width="9" stroke-linejoin="round"/>
+<g stroke="#808089" stroke-width="9" stroke-linejoin="round">
+<path d="M5 26 a16 16 0 0 1 16-16 h28 l8.5 11 h49.5 a16 16 0 0 1 16 16 v68 a16 16 0 0 1-16 16 H21 a16 16 0 0 1-16-16z" fill="#fff"/>
+</g>
+<g stroke="#2f6fde" stroke-width="12" stroke-linecap="round" fill="none"><path d="M35.11 67.47 A29 29 0 0 1 79.79 45.68"/><path d="M92.89 72.53 A29 29 0 0 1 48.21 94.32"/></g>
+<g fill="#2f6fde" stroke="#2f6fde" stroke-width="3" stroke-linejoin="round"><path d="M87.42 33.94 L88.32 54.21 L72.17 57.42 z"/><path d="M40.58 106.06 L39.68 85.79 L55.83 82.58 z"/></g>
+</g></svg>

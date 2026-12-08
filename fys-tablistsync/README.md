@@ -2,7 +2,7 @@
 
 Zeigt die offenen Tabs, die Lesezeichen und den Verlauf deiner anderen Geräte als Liste – über deine eigene Nextcloud oder einen WebDAV-Server, optional verschlüsselt. Nichts wird **gespiegelt**: Du entscheidest selbst, was du öffnest.
 
-Hersteller: furioSys · Version 2.4.0.3 · Lizenz: GPL-3.0-or-later (siehe `LICENSE`)
+Hersteller: furioSys · Version 2.4.0.4 · Lizenz: GPL-3.0-or-later (siehe `LICENSE`)
 
 ## Installation (Vivaldi, Windows/Linux/macOS)
 

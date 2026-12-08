@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs><linearGradient id="fys-g" x1="0" y1="5" x2="0" y2="123" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#4682b4"/><stop offset="1" stop-color="#3a6f9c"/></linearGradient></defs>
 <g transform="translate(64 64) scale(0.97) translate(-64 -64)">
-<path d="M62 21 l6.5-9.5 a5 5 0 0 1 4.1-2.2 h26.8 a5 5 0 0 1 4.1 2.2 l6.5 9.5z" fill="#c4c4cb" stroke="#c4c4cb" stroke-width="9" stroke-linejoin="round"/>
-<g stroke="#808089" stroke-width="9" stroke-linejoin="round">
-<path d="M5 26 a16 16 0 0 1 16-16 h28 l8.5 11 h49.5 a16 16 0 0 1 16 16 v68 a16 16 0 0 1-16 16 H21 a16 16 0 0 1-16-16z" fill="#fff"/>
+<path d="M62 21 l6.5-9.5 a5 5 0 0 1 4.1-2.2 h26.8 a5 5 0 0 1 4.1 2.2 l6.5 9.5z" fill="#8fb4d6" stroke="#8fb4d6" stroke-width="9" stroke-linejoin="round"/>
+<g stroke="url(#fys-g)" stroke-width="9" stroke-linejoin="round">
+<path d="M5 26 a16 16 0 0 1 16-16 h28 l8.5 11 h49.5 a16 16 0 0 1 16 16 v68 a16 16 0 0 1-16 16 H21 a16 16 0 0 1-16-16z" fill="url(#fys-g)"/>
 </g>
-<g stroke="#2f6fde" stroke-width="12" stroke-linecap="round" fill="none"><path d="M35.11 67.47 A29 29 0 0 1 79.79 45.68"/><path d="M92.89 72.53 A29 29 0 0 1 48.21 94.32"/></g>
-<g fill="#2f6fde" stroke="#2f6fde" stroke-width="3" stroke-linejoin="round"><path d="M87.42 33.94 L88.32 54.21 L72.17 57.42 z"/><path d="M40.58 106.06 L39.68 85.79 L55.83 82.58 z"/></g>
+<g stroke="#fff" stroke-width="12" stroke-linecap="round" fill="none"><path d="M35.11 67.47 A29 29 0 0 1 79.79 45.68"/><path d="M92.89 72.53 A29 29 0 0 1 48.21 94.32"/></g>
+<g fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"><path d="M87.42 33.94 L88.32 54.21 L72.17 57.42 z"/><path d="M40.58 106.06 L39.68 85.79 L55.83 82.58 z"/></g>
 </g></svg>

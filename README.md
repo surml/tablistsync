@@ -2,7 +2,7 @@
 
 Browser-Erweiterung für Chromium-Browser (Vivaldi, Chrome, Edge, Brave), die offene Tabs, Lesezeichen und Verlauf über die eigene Nextcloud oder einen anderen WebDAV-Server abgleicht. Sie zeigt eine Liste mit Reitern für alle verbundenen Geräte. In den Browser geschrieben wird nichts; Einträge lassen sich bei Bedarf über das Kontextmenü in die eigenen Lesezeichen importieren. Optional ist alles mit einer Passphrase verschlüsselt (AES-256-GCM).
 
-Hersteller: furioSys · Version 2.4.0.4
+Hersteller: furioSys · Version 2.4.0.5
 
 Dieses Projekt wurde mit Unterstützung von KI (Claude von Anthropic) entwickelt.
 
